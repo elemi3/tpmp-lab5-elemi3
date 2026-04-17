@@ -1,0 +1,13 @@
+# Xcode
+*.xcodeproj
+*.xcworkspace
+*.xcuserstate
+DerivedData/
+
+# Objective-C
+*.o
+*.exe
+*.out
+
+# macOS
+.DS_Store
